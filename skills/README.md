@@ -25,6 +25,7 @@ Cada pasta tem um `SKILL.md`, no formato que o Claude Code e outros agentes leem
 | [paineis-ilustrados](paineis-ilustrados/SKILL.md) | desenho para número, lista e comparação | — |
 | [pesquisa-de-trilhas](pesquisa-de-trilhas/SKILL.md) | busca e compara músicas | — |
 | [revisao-de-cortes-no-premiere](revisao-de-cortes-no-premiere/SKILL.md) | confere cada corte | — |
+| [primeira-vez](primeira-vez/SKILL.md) | guia quem nunca usou, da instalação ao primeiro corte | ✓ |
 | [sequencias-de-broadcast](sequencias-de-broadcast/SKILL.md) | sequência e volume para TV | — |
 | [tela-dividida](tela-dividida/SKILL.md) | pessoa embaixo, imagem em cima | — |
 | [tempo-de-locucao](tempo-de-locucao/SKILL.md) | estima a duração do roteiro | ✓ |

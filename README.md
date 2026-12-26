@@ -6,6 +6,8 @@ O agente faz o trabalho repetitivo e mede. A pessoa escolhe o take, ouve o som e
 
 > **Skill** é uma pasta com um `SKILL.md`: instruções que o agente lê antes de fazer um tipo de tarefa. **MCP** é a ponte que deixa o agente mexer em outro programa, como o Premiere.
 
+**Primeira vez?** [Comece aqui](COMECE-AQUI.md). O agente te guia da instalação ao primeiro corte.
+
 ## O fluxo
 
 ```mermaid
@@ -59,16 +61,19 @@ Escolha uma ferramenta para montar e vá com ela até o fim. Trocar no meio obri
 
 ## Como começar
 
+Se nunca usou, siga o [passo a passo guiado](COMECE-AQUI.md). Para quem já conhece terminal e agentes:
+
 1. Instale o básico. No Mac:
 
    ```bash
-   brew install ffmpeg node python yt-dlp
+   brew install ffmpeg-full node python yt-dlp
+   brew link --force ffmpeg-full
    python3 -m venv ~/.venv-video
    source ~/.venv-video/bin/activate
    pip install numpy pillow fonttools
    ```
 
-   O `source` precisa ser repetido em cada terminal novo, antes de rodar os scripts.
+   O `ffmpeg` comum do Homebrew vem sem legenda e sem texto na imagem, por isso o `ffmpeg-full`. O `source` precisa ser repetido em cada terminal novo, antes de rodar os scripts.
 
 2. Clone e copie as skills para o seu agente. No Claude Code:
 
@@ -91,8 +96,9 @@ Escolha uma ferramenta para montar e vá com ela até o fim. Trocar no meio obri
 ## O que tem aqui
 
 ```
+COMECE-AQUI.md  o caminho de quem nunca usou
 processo/       o guia, um arquivo por etapa
-skills/         25 skills nossas, prontas para copiar
+skills/         26 skills nossas, prontas para copiar
 ferramentas/    lista de programas e scripts de apoio
 premiere-mcp/   instalação e uso do Premiere com agente
 ```
