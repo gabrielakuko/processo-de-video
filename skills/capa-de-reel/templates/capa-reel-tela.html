@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, initial-scale=1"><title>Capa do Reel | {{TEMA}}</title>
+<!-- Template de capa de Reel SEM pessoa (cartão com tela real). Use quando o vídeo não tiver a pessoa falando. Template genérico de capa de Reel. Troque {{...}} e o bloco :root com valores do DESIGN.md e dos tokens do cliente. Não deixe cor ou fonte de outro cliente. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="{{FONTE_LINK}}" rel="stylesheet">
+<style>
+:root{
+  --fonte:{{FONTE_FAMILIA}},system-ui,sans-serif; /* fonte do design do cliente */
+  --texto:{{COR_TEXTO}};            /* texto principal e base inferior */
+  --fundo:{{COR_FUNDO}};            /* fundo claro */
+  --destaque:{{COR_DESTAQUE}};      /* cor de marca: marcador, círculo, botão */
+  --destaque-claro:{{COR_DESTAQUE_CLARA}}; /* círculo externo */
+  --destaque-escuro:{{COR_DESTAQUE_ESCURA}}; /* eyebrow: contraste mínimo 4,5:1 sobre o fundo */
+  --sobre-destaque:{{COR_SOBRE_DESTAQUE}};   /* texto sobre o destaque: contraste mínimo 4,5:1 */
+}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+body{font-family:var(--fonte);color:var(--texto);background:var(--fundo)}
+.capa{position:relative;width:1080px;height:1920px;overflow:hidden;background:linear-gradient(180deg,#fff 0,var(--fundo) 55%)}
+.logo{position:absolute;top:150px;left:37px;width:250px;height:auto} /* ajustar left para alinhar o desenho do logo à margem de 76 px */
+.programa{position:absolute;top:172px;right:76px;display:flex;align-items:center;gap:14px;font-size:23px;font-weight:800;letter-spacing:5px;color:var(--destaque-escuro)}
+.programa i{width:12px;height:12px;border-radius:50%;background:var(--destaque)}
+.headline{position:absolute;top:270px;left:76px;width:928px;margin:0;text-align:center;font-size:{{TAMANHO_TITULO}}px;line-height:1.12;font-weight:800;letter-spacing:-3px}
+.mark{background:linear-gradient(var(--destaque),var(--destaque)) 0 58%/100% 78% no-repeat;color:var(--sobre-destaque);padding:0 20px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.aro{position:absolute;left:110px;top:700px;width:860px;height:860px;border-radius:50%;background:var(--destaque-claro)}
+.aro2{position:absolute;left:600px;top:1120px;width:420px;height:420px;border-radius:50%;background:var(--destaque)}
+.anel{position:absolute;left:-220px;top:640px;width:520px;height:520px;border:1px solid color-mix(in srgb,var(--destaque) 35%,transparent);border-radius:50%}
+.cartao{position:absolute;left:230px;top:640px;width:620px;height:{{ALTURA_CARTAO}}px;border-radius:36px;border:10px solid #fff;background:#fff url(assets/{{TELA_ARQUIVO}}) top center/cover no-repeat;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.base{position:absolute;left:0;right:0;top:1640px;height:280px;background:linear-gradient(180deg,color-mix(in srgb,var(--texto) 0%,transparent) 0,var(--texto) 150px,var(--texto) 100%)}
+.selo{position:absolute;left:76px;top:1498px;display:flex;align-items:center;gap:14px;padding:20px 30px;border-radius:999px;background:#fff;color:var(--texto);font-size:30px;font-weight:800;box-shadow:0 14px 30px rgba(0,0,0,.22)}
+.selo i{width:16px;height:16px;border-radius:50%;background:var(--destaque)}
+.cta{position:absolute;left:76px;right:76px;top:1790px;display:flex;align-items:center;justify-content:center}
+.cta b{display:inline-flex;align-items:center;height:68px;padding:0 34px;border-radius:999px;background:var(--destaque);color:var(--sobre-destaque);font-weight:800;font-size:28px}
+</style></head><body><main class="capa">
+<img class="logo" src="assets/{{LOGO_ARQUIVO}}" alt="{{CLIENTE}}">
+<div class="programa"><i></i>{{EYEBROW}}</div>
+<h1 class="headline">{{LINHA_1}}<br>{{LINHA_2}}<br><span class="mark">{{LINHA_3_DESTAQUE}}</span></h1>
+<div class="aro"></div><div class="aro2"></div><div class="anel"></div>
+<div class="cartao"></div>
+<div class="base"></div>
+<div class="selo"><i></i>{{PUBLICO}}</div>
+<div class="cta"><b>{{CTA}}</b></div>
+</main></body></html>

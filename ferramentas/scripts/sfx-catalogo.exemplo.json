@@ -1,0 +1,45 @@
+{
+  "_leia": "Exemplo. Copie para sfx-catalogo.json e aponte para os SEUS sons, com licença. SFX é sugestão, não regra. 'aprovados' = sons já aprovados em algum vídeo; 'proibidos' = recusados (a prancha recusa estes nomes). Campos: arquivo, sync (s: onde está o ataque dentro do trecho), de/ate (s: trecho do arquivo), filtro (ffmpeg -af), pico (dBFS sugerido), uso.",
+  "pastas": {
+    "SFX": "/caminho/da/sua/biblioteca/"
+  },
+  "aprovados": {
+    "click": {
+      "arquivo": "$SFX/click.wav",
+      "sync": 0.05,
+      "pico": -18,
+      "uso": "item de lista, contador, botão"
+    },
+    "shutter": {
+      "arquivo": "$SFX/shutter.wav",
+      "sync": 0.02,
+      "pico": -15,
+      "uso": "foto entrando na tela"
+    },
+    "papel": {
+      "arquivo": "$SFX/papel.wav",
+      "sync": 0.72,
+      "pico": -21,
+      "uso": "cartão ou papel entrando"
+    },
+    "sub-boom": {
+      "arquivo": "$SFX/sub-boom.wav",
+      "sync": 0,
+      "ate": 3.0,
+      "filtro": "lowpass=f=160,pan=mono|c0=0.5*c0+0.5*c1",
+      "pico": -15,
+      "uso": "logo final; deixar ~80 ms de folga depois do corte"
+    }
+  },
+  "proibidos": [
+    "sino",
+    "fairy",
+    "hit metalico"
+  ],
+  "notas": [
+    "Uma mesma ação, um mesmo som.",
+    "Pan alternado leve (-0.2/+0.2) em sons repetidos evita efeito metralhadora.",
+    "SFX tonais na mesma tonalidade da trilha.",
+    "Sem SFX em cima de palavra importante; antes ou no vale da fala."
+  ]
+}

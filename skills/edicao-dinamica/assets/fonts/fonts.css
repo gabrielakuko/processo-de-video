@@ -1,0 +1,16 @@
+/* Copie as regras @font-face abaixo para dentro do index.html do projeto HyperFrames e os .ttf para assets/fonts/.
+   Não linke este arquivo como stylesheet: os url() aqui são relativos ao documento, não ao CSS.
+   Gabarito: legenda e texto corrido. Momo Trust Display: acentos e destaques.
+   Licença das duas: SIL Open Font License 1.1 (arquivos OFL-*.txt). Fonte: github.com/google/fonts, pasta ofl. */
+@font-face {
+  font-family: "Gabarito";
+  src: url("assets/fonts/Gabarito-Variable.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Momo Trust Display";
+  src: url("assets/fonts/MomoTrustDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
